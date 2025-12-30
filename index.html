@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pelaporan Kerusakan Komputer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Sistem Pelaporan Kerusakan Perangkat Komputer</h1>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#form">Form Laporan</a>
+</nav>
+
+<main>
+    <section id="home">
+        <h2>Home</h2>
+        <p>Halaman ini digunakan untuk melaporkan kerusakan perangkat komputer.</p>
+    </section>
+
+    <section id="form">
+        <h2>Form Pelaporan</h2>
+
+        <form action="proses.php" method="POST" onsubmit="return validasiForm()">
+            <label>Nama Pelapor</label>
+            <input type="text" id="nama" name="nama">
+
+            <label>Jenis Perangkat</label>
+            <select id="perangkat" name="perangkat">
+                <option value="">-- Pilih Perangkat --</option>
+                <option value="Komputer">Komputer</option>
+                <option value="Laptop">Laptop</option>
+                <option value="Printer">Printer</option>
+                <option value="Scanner">Scanner</option>
+                <option value="Printer AIO">Printer All In One</option>
+                <option value="Proyektor">Proyektor</option>
+                <option value="Monitor">Monitor</option>
+            </select>
+
+            <label>Jenis Kerusakan</label>
+            <input type="text" id="kerusakan" name="kerusakan">
+
+            <label>Lokasi</label>
+            <input type="text" id="lokasi" name="lokasi">
+
+            <label>Keterangan Kerusakan</label>
+            <textarea id="keterangan" name="keterangan"></textarea>
+
+            <button type="submit">Kirim Laporan</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>© 2025 OOP</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
